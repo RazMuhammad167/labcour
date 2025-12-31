@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "822569027444",
+    "project_id": "navttc-45",
+    "storage_bucket": "navttc-45.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:822569027444:android:b6267e6f570e4558ac8e21",
+        "android_client_info": {
+          "package_name": "com.example.labcour"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9GD5KfLJRQZWlTuzlDGtuhMG6YJC7pfU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
